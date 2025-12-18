@@ -381,6 +381,7 @@ class LangGraphAgent:
 
         kwargs = self.get_stream_kwargs(
             input=stream_input,
+            config=config,
             fork=fork,
             subgraphs=bool(subgraphs_stream_enabled),
             version="v2",
